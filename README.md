@@ -5,6 +5,20 @@ Courses for the ExamAdvantage Program
 
 <!-- changelog -->
 
+### 26329.01 - 2026-11-26
+
+**Courses:** ISACA_CISM_2024 · ISACA_CISM_2026
+
+CISM 2026 is new, for the ISACA CISM exam outline dated November 1, 2026. Full notes: [ExamAdvantage changelog](https://www.certificationtoolanddie.com/exam-advantage/changelog).
+
+**New course**
+- **ISACA CISM 2026:** 11,458 pages and 26,928 practice questions across the four domains, following the 2026 outline: new topics on enterprise architecture (1B2) and information security architecture (3A1), the new task statements on business unit integration, architecture alignment, technology monitoring and the security exception process, and vulnerability management (T27) and threat management (T28) as separate tasks.
+
+**CISM 2024 under its own name**
+- The earlier CISM course, for the 2024 outline (retired November 1, 2026), is now **CISM 2024** (course id ISACA_CISM_2024), unchanged. Progress made in the earlier CISM course stays with the course id ISACA_CISM_2026: after you update to CISM 2026, answers on topics that no longer exist are removed, and some answers may show against renumbered topics. CISM 2024 starts with no progress.
+
+**Program versions:** programs from 26325.1552 list both CISM courses from this release's course list. Older programs offer CISM 2026 as an update to their CISM course.
+
 ### 26324.01 - 2026-11-20
 
 CMMC Certified Assessor (CCA) and CMMC Certified Professional (CCP)
