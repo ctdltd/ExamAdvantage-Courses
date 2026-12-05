@@ -5,6 +5,33 @@ Courses for the ExamAdvantage Program
 
 <!-- changelog -->
 
+### 26339.01 - 2026-12-05
+
+**Courses:** EC-COUNCIL_CCISO_2026 · EC-COUNCIL_CEH_2026 · EC-COUNCIL_CHFI_2024 · EC-COUNCIL_CND_2024 · EC-COUNCIL_CPENT_2025 · EC-COUNCIL_CSA_2025 · EC-COUNCIL_CTIA_2024 · EC-COUNCIL_ECIH_2024
+
+Course update Â· EC-Council Â· eight new courses
+
+ExamAdvantage now covers EC-Council. Eight courses join the EC-Council tab: CCISO, CEH, CHFI, CND, CPENT, CSA, CTIA and ECIH.
+
+**New: EC-Council courses**
+
+| Course | Exam | Topics covered | Practice questions |
+|---|---|---|---|
+| Certified Chief Information Security Officer (CCISO) | 712-50 | 8,022 | 24,066 |
+| Certified Ethical Hacker (CEH) | 312-50 | 5,270 | 15,810 |
+| Computer Hacking Forensic Investigator (CHFI) | 312-49 | 12,005 | 36,015 |
+| Certified Network Defender (CND) | 312-38 | 8,585 | 25,755 |
+| Certified Penetration Testing Professional (CPENT) | practical exam | 2,802 | 8,406 |
+| Certified SOC Analyst (CSA) | 312-39 | 3,854 | 11,562 |
+| Certified Threat Intelligence Analyst (CTIA) | 312-85 | 2,334 | 7,002 |
+| EC-Council Certified Incident Handler (ECIH) | 212-89 | 2,877 | 8,631 |
+
+- 45,749 topics covered in all, following each exam's outline down to its individual subjects.
+- Every topic has a Deep Dive, a Real-World Example, an Exam Tip and a "Relevance to the EC-Council Role" box that ties the topic to the job the certification is for and to its place in the exam outline.
+- 137,247 practice questions written as workplace scenarios, with an explanation for every option and a key reference.
+- Activity reports for EC-Council courses are ECE reports.
+- Programs from 26325.1552 list the new courses from this release's course list. An older program needs an update first.
+
 ### 26329.01 - 2026-11-26
 
 **Courses:** ISACA_CISM_2024 · ISACA_CISM_2026
