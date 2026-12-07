@@ -5,6 +5,33 @@ Courses for the ExamAdvantage Program
 
 <!-- changelog -->
 
+### 26341.01 - 2026-12-07
+
+**Courses:** COMPTIA_CYSAPLUS_2026 · COMPTIA_PENTESTPLUS_2024 · COMPTIA_SECAIPLUS_2026 · COMPTIA_SECOTPLUS_2026 · COMPTIA_SECURITYPLUS_2026 · COMPTIA_SECURITYX_2024
+
+Course update Â· CompTIA Â· five new courses and CySA+ updated
+
+The CompTIA tab grows from one course to six. Security+, SecurityX, PenTest+, SecAI+ and the new SecOT+ join CySA+, which is updated in this release.
+
+**New: CompTIA courses**
+
+| Course | Outline | Topics covered | Practice questions |
+|---|---|---|---|
+| CompTIA Security+ | 2026 | 10,581 | 31,743 |
+| CompTIA SecurityX | 2024 | 13,072 | 39,216 |
+| CompTIA PenTest+ | 2024 | 5,968 | 17,904 |
+| CompTIA SecAI+ | 2026 | 2,898 | 8,694 |
+| CompTIA SecOT+ | 2026 | 4,822 | 14,466 |
+
+**Updated: CompTIA CySA+ 2026**
+- Short sections lengthened, question options rebalanced so the longest option no longer gives the answer away, and the course audited again with the five new courses.
+
+- 37,341 topics covered in the five new courses (42,344 across all six), following each exam's outline down to its individual subjects.
+- Every topic has a Deep Dive, a Real-World Example, an Exam Tip and a "Relevance to the CompTIA Role" box that ties the topic to the job the certification is for and to its place in the exam outline.
+- SecOT+ is written for operational technology work: safety and the running process first, with examples set in plants, utilities, water systems and pipelines.
+- 112,023 new practice questions (127,032 across all six courses) written as workplace scenarios, with an explanation for every option and a key reference.
+- Programs from 26325.1552 list the new courses from this release's course list. An older program needs an update first.
+
 ### 26339.01 - 2026-12-05
 
 **Courses:** EC-COUNCIL_CCISO_2026 · EC-COUNCIL_CEH_2026 · EC-COUNCIL_CHFI_2024 · EC-COUNCIL_CND_2024 · EC-COUNCIL_CPENT_2025 · EC-COUNCIL_CSA_2025 · EC-COUNCIL_CTIA_2024 · EC-COUNCIL_ECIH_2024
