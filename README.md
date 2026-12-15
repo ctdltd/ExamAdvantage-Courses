@@ -9,6 +9,42 @@ Courses for the ExamAdvantage Program
 
 **Courses:** CSA_CCSK_2024 · CSA_CCSKPLUS_2024 · IAPP_AIGP_2026 · IAPP_CIPM_2025 · IAPP_CIPPA_2025 · IAPP_CIPPC_2025 · IAPP_CIPPE_2025 · IAPP_CIPPUS_2025 · IAPP_CIPT_2025 · ISACA_CCS_2027
 
+Course update · CSA, IAPP and ISACA · ten new courses
+
+Two new tabs, CSA and IAPP, and a new ISACA course.
+
+**New: CSA (Cloud Security Alliance)**
+
+| Course | Outline | Topics covered | Practice questions |
+|---|---|---|---|
+| CCSK (Certificate of Cloud Security Knowledge) | v5 | 1,738 | 5,214 |
+| CCSK Plus (CCSK with the hands-on labs) | v5 | 2,006 | 6,018 |
+
+**New: IAPP (International Association of Privacy Professionals)**
+
+| Course | Outline | Topics covered | Practice questions |
+|---|---|---|---|
+| AIGP (Artificial Intelligence Governance Professional) | 2026 | 1,409 | 4,227 |
+| CIPM (Certified Information Privacy Manager) | 2025 | 1,274 | 3,822 |
+| CIPP/A (Asia) | 2025 | 1,178 | 3,534 |
+| CIPP/C (Canada) | 2025 | 1,168 | 3,504 |
+| CIPP/E (Europe) | 2025 | 1,391 | 4,173 |
+| CIPP/US (United States) | 2025 | 1,644 | 4,932 |
+| CIPT (Certified Information Privacy Technologist) | 2025 | 1,281 | 3,843 |
+
+**New: ISACA CCS (Certified Cybersecurity Specialist)**
+
+| Course | Outline | Topics covered | Practice questions |
+|---|---|---|---|
+| CCS | 2027 | 4,625 | 13,875 |
+
+- 17,714 topics covered across the ten courses, following each exam's outline down to its individual subjects.
+- Every topic has a Deep Dive, a Real-World Example, an Exam Tip and a relevance box that ties the topic to the job the certification is for and to its place in the exam outline.
+- The IAPP law courses were checked against the law as it stands in December 2026, finding by finding, and corrected where the law has moved.
+- CCS is written for the early-career specialist the exam is for: someone who configures, monitors and responds, and escalates risk decisions rather than making them alone.
+- 53,142 new practice questions written as workplace scenarios, with an explanation for every option and a key reference.
+- The CSA and IAPP courses need program 26348.0755 or later. CCS appears in programs from 26325.1552 through this release's course list.
+
 ### 26341.01 - 2026-12-07
 
 **Courses:** COMPTIA_CYSAPLUS_2026 · COMPTIA_PENTESTPLUS_2024 · COMPTIA_SECAIPLUS_2026 · COMPTIA_SECOTPLUS_2026 · COMPTIA_SECURITYPLUS_2026 · COMPTIA_SECURITYX_2024
